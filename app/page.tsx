@@ -6,7 +6,7 @@ import { useEffect, useState } from 'react'
 import CorrectSvg from './LogoC'
 interface objShape { todoString: string, id: number, marked: boolean }
 const obje11111111: objShape = {
-  id: 2, marked: false, todoString: 'hello dude'
+  id: 2, marked: false, todoString: 'first todo'
 }
 export default function Input() {
   const [newId, setNewId] = useState(10)
@@ -33,7 +33,7 @@ export default function Input() {
   }
   return (
     <section className={`ppp relative px-2 flex min-h-screen items-center flex-col pb-10 pt-[45vh]`}>
-      <div className={`flex absolute left-1/2 -translate-x-1/2 top-10`}>toy have {alltodosArray.length} {alltodosArray.length == 1 ? 'todo' : 'todos'}</div>
+      <div className={`flex absolute left-1/2 -translate-x-1/2 top-10`}>you have {alltodosArray.length} {alltodosArray.length == 1 ? 'todo' : 'todos'}</div>
       <div className={`  min-w-80 max-w-150 w-full  `}>
         <form action={handleAction}>
           <input value={inputValue} onChange={(e) => { setInputValue(e.target.value) }} autoFocus={true} placeholder={'Enter A New Todo'} type="text" className={`border-0 text-2xl outline-0 w-full h-15 bg-black text-white px-6 py-2 `} />
